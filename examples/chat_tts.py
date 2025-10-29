@@ -1,49 +1,60 @@
-import asyncio
 import collections
 import io
 import threading
+import asyncio
 
 # pip install pydub
-# pip install gTTS
+# pip install edge-tts
 # need ffmpeg, pyAudio or simpleaudio.
-import gtts
 import pydub
 import pydub.playback
+import edge_tts
 
-from chzzkpy.offical import Client, Message, UserPermission
+from chzzkpy_lts import ChatClient, ChatMessage
+
+import logging
+
+root = logging.getLogger()
+root.setLevel(logging.DEBUG)
+if not root.handlers:
+    logging.StreamHandler().setLevel(logging.DEBUG)
 
 # Configuration
-client_id = "client_id"
-client_secret = "client_secret"
+channel_id = "service_channel_id"
+authorization_key = "authorization_key"
+session_key = "session_key"
 
-loop = asyncio.get_event_loop()
-client = Client(client_id, client_secret, loop=loop)
+client = ChatClient(channel_id)
 queue = collections.deque()
+thread = None
 
 
-def _speak_with_text_to_speech():
-    while len(queue):
+async def _speak_text(text: str):
+    communicate = edge_tts.Communicate(text, voice="ko-KR-Neural2")
+
+    mp3_data = io.BytesIO()
+    async for chunk in communicate.stream():
+        mp3_data.write(chunk)
+    mp3_data.seek(0)
+
+    audio = pydub.AudioSegment.from_file(mp3_data, format="mp3")
+    pydub.playback.play(audio)
+
+
+async def _speak_with_edge_tts():
+    while queue:
         text = queue.popleft()
-        tts = gtts.gTTS(text=text, lang="ko", slow=False)
-        for generator in tts.stream():
-            fp = io.BytesIO(generator)
-            audio = pydub.AudioSegment.from_file(fp, format="mp3")
-            pydub.playback.play(audio)
+        await _speak_text(text)
 
+
+def start_edge_tts_thread():
     global thread
-    thread = threading.Thread(target=_speak_with_text_to_speech)
 
+    def run_loop():
+        asyncio.run(_speak_with_edge_tts())
 
-# Korean
-# gTTS와 pydub는 synchronous-blocking (동기-블록)으로 처리됩니다.
-# 함수가 호출되면, gTTS.stream() 함수와 pydub.play() 함수를 작동하는 과정에서 chat-client가 일시 정지할 수 있습니다.
-# 결과적으로 웹 소켓은 항상 Keep-Alive가 필요하기 때문에, ConnectionClosed 예외를 초래할 수 있습니다.
-
-# English
-# gTTS and pydub is synchronous(blocking).
-# When the method is called, chat-client pauses to process gTTS.stream() and pydub.play().
-# As a result can cause ConnectionClosed (web socket always needs Keep-Alive)
-thread = threading.Thread(target=_speak_with_text_to_speech)
+    thread = threading.Thread(target=run_loop)
+    thread.start()
 
 
 @client.event
@@ -52,21 +63,10 @@ async def on_connect():
 
 
 @client.event
-async def on_chat(message: Message):
+async def on_chat(message: ChatMessage):
     queue.append(message.content)
-    if not thread.is_alive():
-        thread.start()
+    if thread is None or not thread.is_alive():
+        start_edge_tts_thread()
 
 
-async def main():
-    authorization_url = client.generate_authorization_token_url(
-        redirect_url="https://localhost", state="abcd12345"
-    )
-    print(f"Please login with this url: {authorization_url}")
-    code = input("Please input response code: ")
-
-    user_client = await client.generate_user_client(code, "abcd12345")
-    await user_client.connect(UserPermission(chat=True))
-
-
-asyncio.run(main())
+client.run(authorization_key, session_key)

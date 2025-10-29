@@ -1,0 +1,2119 @@
+[
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Callable",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Coroutine",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Literal",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "TYPE_CHECKING",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Literal",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Literal",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "TypeVar",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Callable",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Literal",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "TYPE_CHECKING",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Annotated",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Literal",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "TypeVar",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Generic",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "TYPE_CHECKING",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Callable",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "TYPE_CHECKING",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Annotated",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Literal",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Literal",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "TYPE_CHECKING",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Annotated",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Generic",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "TypeVar",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Generic",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "TypeVar",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "TYPE_CHECKING",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "TYPE_CHECKING",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Annotated",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Final",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Literal",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Union",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Annotated",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Literal",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "TYPE_CHECKING",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Annotated",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "datetime",
+        "description": "datetime",
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "AliasChoices",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "AliasChoices",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Json",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "ConfigDict",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "PrivateAttr",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "computed_field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "computed_field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "PrivateAttr",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BeforeValidator",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "ConfigDict",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Extra",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "PrivateAttr",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BeforeValidator",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "ConfigDict",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Json",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BeforeValidator",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BeforeValidator",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BeforeValidator",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "ConfigDict",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "aiohttp",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "aiohttp",
+        "description": "aiohttp",
+        "detail": "aiohttp",
+        "documentation": {}
+    },
+    {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "logging",
+        "description": "logging",
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "IntEnum",
+        "importPath": "enum",
+        "description": "enum",
+        "isExtraImport": true,
+        "detail": "enum",
+        "documentation": {}
+    },
+    {
+        "label": "Enum",
+        "importPath": "enum",
+        "description": "enum",
+        "isExtraImport": true,
+        "detail": "enum",
+        "documentation": {}
+    },
+    {
+        "label": "Enum",
+        "importPath": "enum",
+        "description": "enum",
+        "isExtraImport": true,
+        "detail": "enum",
+        "documentation": {}
+    },
+    {
+        "label": "Enum",
+        "importPath": "enum",
+        "description": "enum",
+        "isExtraImport": true,
+        "detail": "enum",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "get",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "post",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "put",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "delete",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "Query",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "BodyJson",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "request",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "get",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "post",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "put",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "delete",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "Query",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "BodyJson",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "Session",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "get",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "Query",
+        "importPath": "ahttp_client",
+        "description": "ahttp_client",
+        "isExtraImport": true,
+        "detail": "ahttp_client",
+        "documentation": {}
+    },
+    {
+        "label": "get_pydantic_response_model",
+        "importPath": "ahttp_client.extension",
+        "description": "ahttp_client.extension",
+        "isExtraImport": true,
+        "detail": "ahttp_client.extension",
+        "documentation": {}
+    },
+    {
+        "label": "get_pydantic_response_model",
+        "importPath": "ahttp_client.extension",
+        "description": "ahttp_client.extension",
+        "isExtraImport": true,
+        "detail": "ahttp_client.extension",
+        "documentation": {}
+    },
+    {
+        "label": "get_pydantic_response_model",
+        "importPath": "ahttp_client.extension",
+        "description": "ahttp_client.extension",
+        "isExtraImport": true,
+        "detail": "ahttp_client.extension",
+        "documentation": {}
+    },
+    {
+        "label": "functools",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "functools",
+        "description": "functools",
+        "detail": "functools",
+        "documentation": {}
+    },
+    {
+        "label": "wraps",
+        "importPath": "functools",
+        "description": "functools",
+        "isExtraImport": true,
+        "detail": "functools",
+        "documentation": {}
+    },
+    {
+        "label": "inspect",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "inspect",
+        "description": "inspect",
+        "detail": "inspect",
+        "documentation": {}
+    },
+    {
+        "label": "to_camel",
+        "importPath": "pydantic.alias_generators",
+        "description": "pydantic.alias_generators",
+        "isExtraImport": true,
+        "detail": "pydantic.alias_generators",
+        "documentation": {}
+    },
+    {
+        "label": "RequestCore",
+        "importPath": "ahttp_client.request",
+        "description": "ahttp_client.request",
+        "isExtraImport": true,
+        "detail": "ahttp_client.request",
+        "documentation": {}
+    },
+    {
+        "label": "TemporaryRestrict",
+        "kind": 6,
+        "importPath": "chat.access_token",
+        "description": "chat.access_token",
+        "peekOfCode": "class TemporaryRestrict(ChzzkModel):\n    temporary_restrict: bool\n    times: int\n    duration: Optional[int] = None\n    created_time: Optional[int] = None\nclass AccessToken(ChzzkModel):\n    access_token: str\n    temporary_restrict: TemporaryRestrict\n    real_name_auth: bool\n    extra_token: str",
+        "detail": "chat.access_token",
+        "documentation": {}
+    },
+    {
+        "label": "AccessToken",
+        "kind": 6,
+        "importPath": "chat.access_token",
+        "description": "chat.access_token",
+        "peekOfCode": "class AccessToken(ChzzkModel):\n    access_token: str\n    temporary_restrict: TemporaryRestrict\n    real_name_auth: bool\n    extra_token: str",
+        "detail": "chat.access_token",
+        "documentation": {}
+    },
+    {
+        "label": "Blind",
+        "kind": 6,
+        "importPath": "chat.blind",
+        "description": "chat.blind",
+        "peekOfCode": "class Blind(ChzzkModel):\n    service_id: str\n    time: datetime.datetime = Field(alias=\"messageTime\")\n    blind_type: str\n    blind_user_id: Optional[str]\n    user_id: str\n    message: Optional[str]",
+        "detail": "chat.blind",
+        "documentation": {}
+    },
+    {
+        "label": "ChatClient",
+        "kind": 6,
+        "importPath": "chat.chat_client",
+        "description": "chat.chat_client",
+        "peekOfCode": "class ChatClient(Client):\n    \"\"\"Represents a client to connect Chzzk (Naver Live Streaming).\n    Addition, this class includes chat feature.\n    \"\"\"\n    def __init__(\n        self,\n        channel_id: str,\n        authorization_key: Optional[str] = None,\n        session_key: Optional[str] = None,\n        chat_channel_id: Optional[str] = None,",
+        "detail": "chat.chat_client",
+        "documentation": {}
+    },
+    {
+        "label": "_log",
+        "kind": 5,
+        "importPath": "chat.chat_client",
+        "description": "chat.chat_client",
+        "peekOfCode": "_log = logging.getLogger(__name__)\nclass ChatClient(Client):\n    \"\"\"Represents a client to connect Chzzk (Naver Live Streaming).\n    Addition, this class includes chat feature.\n    \"\"\"\n    def __init__(\n        self,\n        channel_id: str,\n        authorization_key: Optional[str] = None,\n        session_key: Optional[str] = None,",
+        "detail": "chat.chat_client",
+        "documentation": {}
+    },
+    {
+        "label": "ConnectedInfo",
+        "kind": 6,
+        "importPath": "chat.connected",
+        "description": "chat.connected",
+        "peekOfCode": "class ConnectedInfo(ChzzkModel):\n    access_token: str = Field(alias=\"accTkn\")\n    auth: Literal[\"SEND\", \"READ\"]\n    uuid: Optional[str]\n    session_id: str = Field(alias=\"sid\")",
+        "detail": "chat.connected",
+        "documentation": {}
+    },
+    {
+        "label": "DonationRank",
+        "kind": 6,
+        "importPath": "chat.donation",
+        "description": "chat.donation",
+        "peekOfCode": "class DonationRank(ChzzkModel):\n    user_id_hash: str\n    nickname: str = Field(validation_alias=AliasChoices(\"nickname\", \"nickName\"))\n    verified_mark: bool\n    donation_amount: int\n    ranking: int\nclass BaseDonation(ChzzkModel):\n    is_anonymous: bool = True\n    pay_type: str\n    pay_amount: int = 0",
+        "detail": "chat.donation",
+        "documentation": {}
+    },
+    {
+        "label": "BaseDonation",
+        "kind": 6,
+        "importPath": "chat.donation",
+        "description": "chat.donation",
+        "peekOfCode": "class BaseDonation(ChzzkModel):\n    is_anonymous: bool = True\n    pay_type: str\n    pay_amount: int = 0\n    donation_type: str\n    weekly_rank_list: Optional[list[DonationRank]] = Field(default_factory=list)\n    donation_user_weekly_rank: Optional[DonationRank] = None\n    verified_mark: Optional[bool] = False\nclass ChatDonation(BaseDonation):\n    donation_type: Literal[\"CHAT\"]",
+        "detail": "chat.donation",
+        "documentation": {}
+    },
+    {
+        "label": "ChatDonation",
+        "kind": 6,
+        "importPath": "chat.donation",
+        "description": "chat.donation",
+        "peekOfCode": "class ChatDonation(BaseDonation):\n    donation_type: Literal[\"CHAT\"]\nclass VideoDonation(BaseDonation):\n    donation_type: Literal[\"VIDEO\"]\nclass MissionDonation(BaseDonation):\n    donation_type: Literal[\"MISSION\"]\n    mission_donation_id: Optional[str] = None\n    mission_donation_type: Optional[str] = None  # ALONE / GROUP\n    mission_text: str\n    total_pay_amount: int",
+        "detail": "chat.donation",
+        "documentation": {}
+    },
+    {
+        "label": "VideoDonation",
+        "kind": 6,
+        "importPath": "chat.donation",
+        "description": "chat.donation",
+        "peekOfCode": "class VideoDonation(BaseDonation):\n    donation_type: Literal[\"VIDEO\"]\nclass MissionDonation(BaseDonation):\n    donation_type: Literal[\"MISSION\"]\n    mission_donation_id: Optional[str] = None\n    mission_donation_type: Optional[str] = None  # ALONE / GROUP\n    mission_text: str\n    total_pay_amount: int\n    donation_id: Optional[str]  # ???\n    participation_count: int",
+        "detail": "chat.donation",
+        "documentation": {}
+    },
+    {
+        "label": "MissionDonation",
+        "kind": 6,
+        "importPath": "chat.donation",
+        "description": "chat.donation",
+        "peekOfCode": "class MissionDonation(BaseDonation):\n    donation_type: Literal[\"MISSION\"]\n    mission_donation_id: Optional[str] = None\n    mission_donation_type: Optional[str] = None  # ALONE / GROUP\n    mission_text: str\n    total_pay_amount: int\n    donation_id: Optional[str]  # ???\n    participation_count: int\n    user_id_hash: Optional[str] = None\n    nickname: Optional[str] = None",
+        "detail": "chat.donation",
+        "documentation": {}
+    },
+    {
+        "label": "MissionParticipationDonation",
+        "kind": 6,
+        "importPath": "chat.donation",
+        "description": "chat.donation",
+        "peekOfCode": "class MissionParticipationDonation(BaseDonation):\n    donation_type: Literal[\"MISSION_PARTICIPATION\"]\n    mission_donation_id: Optional[str] = None\n    mission_donation_type: Optional[str] = None  # PARTICIPATION\n    mission_text: str\n    total_pay_amount: int\n    related_mission_donation_id: str\n    donation_id: Optional[str]  # ???\n    participation_count: int\n    user_id_hash: Optional[str] = None",
+        "detail": "chat.donation",
+        "documentation": {}
+    },
+    {
+        "label": "ChatCmd",
+        "kind": 6,
+        "importPath": "chat.enums",
+        "description": "chat.enums",
+        "peekOfCode": "class ChatCmd(IntEnum):\n    PING = 0\n    PONG = 10000\n    CONNECT = 100\n    CONNECTED = 10100\n    REQUEST_RECENT_CHAT = 5101\n    RECENT_CHAT = 15101\n    EVENT = 93006\n    CHAT = 93101\n    SPECIAL_CHAT = 93102  # Donation / System Message",
+        "detail": "chat.enums",
+        "documentation": {}
+    },
+    {
+        "label": "ChatType",
+        "kind": 6,
+        "importPath": "chat.enums",
+        "description": "chat.enums",
+        "peekOfCode": "class ChatType(IntEnum):\n    TEXT = 1\n    IMAGE = 2\n    STICKER = 3\n    VIDEO = 4\n    RICH = 5\n    DONATION = 10\n    SUBSCRIPTION = 11\n    SUBSCRIPTION_GIFT = 12\n    SYSTEM_MESSAGE = 30",
+        "detail": "chat.enums",
+        "documentation": {}
+    },
+    {
+        "label": "get_enum",
+        "kind": 2,
+        "importPath": "chat.enums",
+        "description": "chat.enums",
+        "peekOfCode": "def get_enum(cls: type[E], val: Any) -> E:\n    enum_val = [i for i in cls if i.value == val]\n    if len(enum_val) == 0:\n        return val\n    return enum_val[0]",
+        "detail": "chat.enums",
+        "documentation": {}
+    },
+    {
+        "label": "E",
+        "kind": 5,
+        "importPath": "chat.enums",
+        "description": "chat.enums",
+        "peekOfCode": "E = TypeVar(\"E\", bound=\"Enum\")\nclass ChatCmd(IntEnum):\n    PING = 0\n    PONG = 10000\n    CONNECT = 100\n    CONNECTED = 10100\n    REQUEST_RECENT_CHAT = 5101\n    RECENT_CHAT = 15101\n    EVENT = 93006\n    CHAT = 93101",
+        "detail": "chat.enums",
+        "documentation": {}
+    },
+    {
+        "label": "ChatConnectFailed",
+        "kind": 6,
+        "importPath": "chat.error",
+        "description": "chat.error",
+        "peekOfCode": "class ChatConnectFailed(ChzzkpyException):\n    def __init__(self, message: str):\n        super(ChatConnectFailed, self).__init__(message)\n    @classmethod\n    def channel_is_null(cls, channel_id: str):\n        return cls(\n            f\"Client can't retrieve the channel live-status. \"\n            f\"Is the channel({channel_id}) broadcasting live?\"\n        )\n    @classmethod",
+        "detail": "chat.error",
+        "documentation": {}
+    },
+    {
+        "label": "ConnectionClosed",
+        "kind": 6,
+        "importPath": "chat.error",
+        "description": "chat.error",
+        "peekOfCode": "class ConnectionClosed(Exception):\n    def __init__(\n        self, socket: aiohttp.ClientWebSocketResponse, code: Optional[int] = None\n    ):\n        self.code: int = code or socket.close_code or -1\n        self.reason: str = \"\"\n        super().__init__(f\"WebSocket closed with {self.code}\")\nclass WebSocketClosure(Exception):\n    pass\nclass ReconnectWebsocket(Exception):",
+        "detail": "chat.error",
+        "documentation": {}
+    },
+    {
+        "label": "WebSocketClosure",
+        "kind": 6,
+        "importPath": "chat.error",
+        "description": "chat.error",
+        "peekOfCode": "class WebSocketClosure(Exception):\n    pass\nclass ReconnectWebsocket(Exception):\n    pass",
+        "detail": "chat.error",
+        "documentation": {}
+    },
+    {
+        "label": "ReconnectWebsocket",
+        "kind": 6,
+        "importPath": "chat.error",
+        "description": "chat.error",
+        "peekOfCode": "class ReconnectWebsocket(Exception):\n    pass",
+        "detail": "chat.error",
+        "documentation": {}
+    },
+    {
+        "label": "ChzzkWebSocket",
+        "kind": 6,
+        "importPath": "chat.gateway",
+        "description": "chat.gateway",
+        "peekOfCode": "class ChzzkWebSocket:\n    def __init__(\n        self,\n        socket: aiohttp.ClientWebSocketResponse,\n        loop: asyncio.AbstractEventLoop,\n    ):\n        self.socket: aiohttp.ClientWebSocketResponse = socket\n        self.loop: asyncio.AbstractEventLoop = loop\n        self.session_id: Optional[str] = None\n        self._max_timeout: float = 60.0",
+        "detail": "chat.gateway",
+        "documentation": {}
+    },
+    {
+        "label": "_log",
+        "kind": 5,
+        "importPath": "chat.gateway",
+        "description": "chat.gateway",
+        "peekOfCode": "_log = logging.getLogger(__name__)\nclass ChzzkWebSocket:\n    def __init__(\n        self,\n        socket: aiohttp.ClientWebSocketResponse,\n        loop: asyncio.AbstractEventLoop,\n    ):\n        self.socket: aiohttp.ClientWebSocketResponse = socket\n        self.loop: asyncio.AbstractEventLoop = loop\n        self.session_id: Optional[str] = None",
+        "detail": "chat.gateway",
+        "documentation": {}
+    },
+    {
+        "label": "ChzzkAPIChatSession",
+        "kind": 6,
+        "importPath": "chat.http",
+        "description": "chat.http",
+        "peekOfCode": "class ChzzkAPIChatSession(ChzzkAPISession):\n    def __init__(self, loop: Optional[asyncio.AbstractEventLoop] = None):\n        super().__init__(loop=loop)\n    @get_pydantic_response_model()\n    @post(\n        \"/manage/v1/channels/{channel_id}/temporary-restrict-users\",\n        directly_response=True,\n    )\n    @ChzzkSession.configuration(login_able=True, login_required=True)\n    async def temporary_restrict(",
+        "detail": "chat.http",
+        "documentation": {}
+    },
+    {
+        "label": "NaverGameChatSession",
+        "kind": 6,
+        "importPath": "chat.http",
+        "description": "chat.http",
+        "peekOfCode": "class NaverGameChatSession(NaverGameAPISession):\n    def __init__(self, loop: Optional[asyncio.AbstractEventLoop] = None):\n        super().__init__(loop=loop)\n    @get_pydantic_response_model()\n    @get(\"/nng_main/v1/chats/access-token\", directly_response=True)\n    @ChzzkSession.configuration(login_able=True)\n    async def chat_access_token(\n        self,\n        channel_id: Annotated[str, Query.to_camel()],\n        chat_type: Annotated[str, BodyJson.to_camel()] = \"STREAMING\",",
+        "detail": "chat.http",
+        "documentation": {}
+    },
+    {
+        "label": "ExtraBase",
+        "kind": 6,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "class ExtraBase(ChzzkModel):\n    pass\nclass Extra(ExtraBase):\n    chat_type: str\n    emojis: Optional[Any] = None\n    os_type: Literal[\"PC\", \"AOS\", \"IOS\"]\n    streaming_channel_id: str\nclass Message(ChzzkModel, Generic[E]):\n    service_id: str = Field(validation_alias=AliasChoices(\"serviceId\", \"svcid\"))\n    channel_id: str = Field(validation_alias=AliasChoices(\"channelId\", \"cid\"))",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "Extra",
+        "kind": 6,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "class Extra(ExtraBase):\n    chat_type: str\n    emojis: Optional[Any] = None\n    os_type: Literal[\"PC\", \"AOS\", \"IOS\"]\n    streaming_channel_id: str\nclass Message(ChzzkModel, Generic[E]):\n    service_id: str = Field(validation_alias=AliasChoices(\"serviceId\", \"svcid\"))\n    channel_id: str = Field(validation_alias=AliasChoices(\"channelId\", \"cid\"))\n    user_id: str = Field(validation_alias=AliasChoices(\"uid\", \"userId\"))\n    profile: Optional[Json[Profile]]",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "Message",
+        "kind": 6,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "class Message(ChzzkModel, Generic[E]):\n    service_id: str = Field(validation_alias=AliasChoices(\"serviceId\", \"svcid\"))\n    channel_id: str = Field(validation_alias=AliasChoices(\"channelId\", \"cid\"))\n    user_id: str = Field(validation_alias=AliasChoices(\"uid\", \"userId\"))\n    profile: Optional[Json[Profile]]\n    content: str = Field(validation_alias=AliasChoices(\"msg\", \"content\"))\n    type: ChatType = Field(\n        validation_alias=AliasChoices(\"msgTypeCode\", \"messageTypeCode\")\n    )\n    extras: Optional[Json[E]]",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "MessageDetail",
+        "kind": 6,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "class MessageDetail(Message[E], Generic[E]):\n    member_count: int = Field(validation_alias=AliasChoices(\"mbrCnt\", \"memberCount\"))\n    message_status: Optional[str] = Field(\n        validation_alias=AliasChoices(\"msgStatusType\", \"messageStatusType\"),\n        default=None,\n    )\n    # message_tid: ???\n    # session: bool\n    @property\n    def is_blind(self) -> bool:",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "ChatMessage",
+        "kind": 6,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "class ChatMessage(MessageDetail[Extra]):\n    @Message._based_client\n    async def pin(self):\n        \"\"\"Pin this message.\"\"\"\n        await self._client.set_notice_message(self)\n    @Message._based_client\n    async def unpin(self):\n        \"\"\"Unpin this message.\"\"\"\n        await self._client.delete_notice_message()\n    @Message._based_client",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "NoticeExtra",
+        "kind": 6,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "class NoticeExtra(Extra):\n    register_profile: Profile\nclass NoticeMessage(Message[NoticeExtra]):\n    @Message._based_client\n    async def unpin(self):\n        \"\"\"Unpin this message.\"\"\"\n        await self._client.delete_notice_message()\nclass ChatDonationExtra(ChatDonation):\n    pass\nclass VideoDonationExtra(VideoDonation):",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "NoticeMessage",
+        "kind": 6,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "class NoticeMessage(Message[NoticeExtra]):\n    @Message._based_client\n    async def unpin(self):\n        \"\"\"Unpin this message.\"\"\"\n        await self._client.delete_notice_message()\nclass ChatDonationExtra(ChatDonation):\n    pass\nclass VideoDonationExtra(VideoDonation):\n    pass\nclass MissionDonationExtra(MissionDonation):",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "ChatDonationExtra",
+        "kind": 6,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "class ChatDonationExtra(ChatDonation):\n    pass\nclass VideoDonationExtra(VideoDonation):\n    pass\nclass MissionDonationExtra(MissionDonation):\n    pass\nclass DonationMessage(\n    MessageDetail[\n        ChatDonationExtra\n        | VideoDonationExtra",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "VideoDonationExtra",
+        "kind": 6,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "class VideoDonationExtra(VideoDonation):\n    pass\nclass MissionDonationExtra(MissionDonation):\n    pass\nclass DonationMessage(\n    MessageDetail[\n        ChatDonationExtra\n        | VideoDonationExtra\n        | MissionDonationExtra\n        | MissionParticipationDonation",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "MissionDonationExtra",
+        "kind": 6,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "class MissionDonationExtra(MissionDonation):\n    pass\nclass DonationMessage(\n    MessageDetail[\n        ChatDonationExtra\n        | VideoDonationExtra\n        | MissionDonationExtra\n        | MissionParticipationDonation\n    ]\n):",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "DonationMessage",
+        "kind": 6,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "class DonationMessage(\n    MessageDetail[\n        ChatDonationExtra\n        | VideoDonationExtra\n        | MissionDonationExtra\n        | MissionParticipationDonation\n    ]\n):\n    @Message._based_client\n    async def approve(self):",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "SubscriptionExtra",
+        "kind": 6,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "class SubscriptionExtra(ExtraBase):\n    month: int\n    tier_name: str\n    nickname: Optional[str] = None\n    tier_no: Optional[int] = None\nclass SubscriptionMessage(MessageDetail[SubscriptionExtra]):\n    pass\nclass SubscriptionGiftExtra(ExtraBase):\n    gift_id: str\n    gift_tier_no: int",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "SubscriptionMessage",
+        "kind": 6,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "class SubscriptionMessage(MessageDetail[SubscriptionExtra]):\n    pass\nclass SubscriptionGiftExtra(ExtraBase):\n    gift_id: str\n    gift_tier_no: int\n    gift_tier_name: str\n    gift_type: Optional[str] = None  # SUBSCRIPTION_GIFT_RECEIVER\n    sender_user_id: Optional[str] = Field(alias=\"userIdHash\", default=None)\n    receiver_user_id: Optional[str] = Field(alias=\"receiverUserIdHash\", default=None)\n    receiver_user: Optional[str] = Field(alias=\"receiverNickname\", default=None)",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "SubscriptionGiftExtra",
+        "kind": 6,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "class SubscriptionGiftExtra(ExtraBase):\n    gift_id: str\n    gift_tier_no: int\n    gift_tier_name: str\n    gift_type: Optional[str] = None  # SUBSCRIPTION_GIFT_RECEIVER\n    sender_user_id: Optional[str] = Field(alias=\"userIdHash\", default=None)\n    receiver_user_id: Optional[str] = Field(alias=\"receiverUserIdHash\", default=None)\n    receiver_user: Optional[str] = Field(alias=\"receiverNickname\", default=None)\n    receiver_user_verified_mark: bool = Field(\n        alias=\"receiverVerifiedMark\", default=False",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "SubscriptionGiftMessage",
+        "kind": 6,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "class SubscriptionGiftMessage(Message[SubscriptionGiftExtra]):\n    pass\nclass SystemExtraParameter(ChzzkModel):\n    register_nickname: str\n    target_nickname: str\n    register_chat_profile: Optional[Json[Profile]] = Field(\n        alias=\"registerChatProfileJson\", default=None\n    )\n    target_profile: Optional[Json[Profile]] = Field(\n        alias=\"targetChatProfileJson\", default=None",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "SystemExtraParameter",
+        "kind": 6,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "class SystemExtraParameter(ChzzkModel):\n    register_nickname: str\n    target_nickname: str\n    register_chat_profile: Optional[Json[Profile]] = Field(\n        alias=\"registerChatProfileJson\", default=None\n    )\n    target_profile: Optional[Json[Profile]] = Field(\n        alias=\"targetChatProfileJson\", default=None\n    )\nclass SystemExtra(ExtraBase):",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "SystemExtra",
+        "kind": 6,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "class SystemExtra(ExtraBase):\n    description: str\n    style_type: int\n    visible_roles: list[str]\n    params: Optional[SystemExtraParameter] = None\nclass SystemMessage(MessageDetail[SystemExtra]):\n    pass",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "SystemMessage",
+        "kind": 6,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "class SystemMessage(MessageDetail[SystemExtra]):\n    pass",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "E",
+        "kind": 5,
+        "importPath": "chat.message",
+        "description": "chat.message",
+        "peekOfCode": "E = TypeVar(\"E\", bound=\"ExtraBase | BaseDonation\")\nclass ExtraBase(ChzzkModel):\n    pass\nclass Extra(ExtraBase):\n    chat_type: str\n    emojis: Optional[Any] = None\n    os_type: Literal[\"PC\", \"AOS\", \"IOS\"]\n    streaming_channel_id: str\nclass Message(ChzzkModel, Generic[E]):\n    service_id: str = Field(validation_alias=AliasChoices(\"serviceId\", \"svcid\"))",
+        "detail": "chat.message",
+        "documentation": {}
+    },
+    {
+        "label": "Badge",
+        "kind": 6,
+        "importPath": "chat.profile",
+        "description": "chat.profile",
+        "peekOfCode": "class Badge(ChzzkModel):\n    name: Optional[str] = None\n    image_url: Optional[str] = None\nclass SubscriptionInfo(ChzzkModel):\n    _badge: Optional[dict[str, str]] = PrivateAttr(default=None)\n    accumulative_month: int\n    tier: int\n    def __init__(self, **kwargs):\n        badge = kwargs.pop(\"badge\", None)\n        super(ChzzkModel, self).__init__(**kwargs)",
+        "detail": "chat.profile",
+        "documentation": {}
+    },
+    {
+        "label": "SubscriptionInfo",
+        "kind": 6,
+        "importPath": "chat.profile",
+        "description": "chat.profile",
+        "peekOfCode": "class SubscriptionInfo(ChzzkModel):\n    _badge: Optional[dict[str, str]] = PrivateAttr(default=None)\n    accumulative_month: int\n    tier: int\n    def __init__(self, **kwargs):\n        badge = kwargs.pop(\"badge\", None)\n        super(ChzzkModel, self).__init__(**kwargs)\n        self._badge = badge\n    @computed_field\n    @property",
+        "detail": "chat.profile",
+        "documentation": {}
+    },
+    {
+        "label": "StreamingProperty",
+        "kind": 6,
+        "importPath": "chat.profile",
+        "description": "chat.profile",
+        "peekOfCode": "class StreamingProperty(ChzzkModel):\n    _following_dt: Optional[dict[str, str]] = PrivateAttr(default=None)\n    _real_time_donation_ranking_dt: Optional[dict[str, str]] = PrivateAttr(default=None)\n    _nickname_color: Optional[dict[str, str]] = PrivateAttr(default=None)\n    _subscription: Optional[dict[str, str]] = PrivateAttr(default=None)\n    def __init__(self, **kwargs):\n        following_dt = kwargs.pop(\"following\", None)\n        real_time_donation_ranking_dt = kwargs.pop(\"realTimeDonationRanking\", None)\n        nickname_color = kwargs.pop(\"nicknameColor\", None)\n        subscription = kwargs.pop(\"subscription\", None)",
+        "detail": "chat.profile",
+        "documentation": {}
+    },
+    {
+        "label": "ActivityBadge",
+        "kind": 6,
+        "importPath": "chat.profile",
+        "description": "chat.profile",
+        "peekOfCode": "class ActivityBadge(Badge):\n    badge_no: int\n    badge_id: str\n    description: Optional[str] = None\n    activated: bool\nclass ViewerBadge(ChzzkModel):\n    type: Optional[str] = None\n    _badge_data: dict[str, str] = PrivateAttr(default=None)\n    def __init__(self, **kwargs):\n        badge_data = kwargs.pop(\"badge\", None) or dict()",
+        "detail": "chat.profile",
+        "documentation": {}
+    },
+    {
+        "label": "ViewerBadge",
+        "kind": 6,
+        "importPath": "chat.profile",
+        "description": "chat.profile",
+        "peekOfCode": "class ViewerBadge(ChzzkModel):\n    type: Optional[str] = None\n    _badge_data: dict[str, str] = PrivateAttr(default=None)\n    def __init__(self, **kwargs):\n        badge_data = kwargs.pop(\"badge\", None) or dict()\n        super(ChzzkModel, self).__init__(**kwargs)\n        self._badge_data = badge_data\n    @computed_field\n    @property\n    def image_url(self) -> Optional[str]:",
+        "detail": "chat.profile",
+        "documentation": {}
+    },
+    {
+        "label": "Profile",
+        "kind": 6,
+        "importPath": "chat.profile",
+        "description": "chat.profile",
+        "peekOfCode": "class Profile(PartialUser):\n    activity_badges: list[ActivityBadge] = Field(default_factory=list)\n    user_role: Optional[UserRole] = Field(alias=\"userRoleCode\", default=None)\n    _badge: Optional[dict[str, str]] = PrivateAttr(default=None)\n    _title: Optional[dict[str, str]] = PrivateAttr(default=None)\n    viewer_badges: list[ViewerBadge] = Field(default_factory=list)\n    streaming_property: Optional[StreamingProperty] = None\n    def __init__(self, **kwargs):\n        bagde_data = kwargs.pop(\"badge\", None)\n        title_data = kwargs.pop(\"title\", None)",
+        "detail": "chat.profile",
+        "documentation": {}
+    },
+    {
+        "label": "RecentChat",
+        "kind": 6,
+        "importPath": "chat.recent_chat",
+        "description": "chat.recent_chat",
+        "peekOfCode": "class RecentChat(ChzzkModel):\n    message_list: list[ChatMessage]\n    user_count: Optional[int]\n    notice: Optional[NoticeMessage] = None",
+        "detail": "chat.recent_chat",
+        "documentation": {}
+    },
+    {
+        "label": "ConnectionState",
+        "kind": 6,
+        "importPath": "chat.state",
+        "description": "chat.state",
+        "peekOfCode": "class ConnectionState:\n    def __init__(\n        self,\n        dispatch: Callable[..., Any],\n        handler: dict[ChatCmd | int, Callable[..., Any]],\n        client: Optional[ChatClient] = None,\n    ):\n        self.dispatch = dispatch\n        self.handler: dict[ChatCmd | int, Callable[..., Any]] = handler\n        self.parsers: dict[ChatCmd, Callable[..., Any]] = dict()",
+        "detail": "chat.state",
+        "documentation": {}
+    },
+    {
+        "label": "log",
+        "kind": 5,
+        "importPath": "chat.state",
+        "description": "chat.state",
+        "peekOfCode": "log = logging.getLogger()\nclass ConnectionState:\n    def __init__(\n        self,\n        dispatch: Callable[..., Any],\n        handler: dict[ChatCmd | int, Callable[..., Any]],\n        client: Optional[ChatClient] = None,\n    ):\n        self.dispatch = dispatch\n        self.handler: dict[ChatCmd | int, Callable[..., Any]] = handler",
+        "detail": "chat.state",
+        "documentation": {}
+    },
+    {
+        "label": "ChatActivityCount",
+        "kind": 6,
+        "importPath": "manage.chat_activity_count",
+        "description": "manage.chat_activity_count",
+        "peekOfCode": "class ChatActivityCount(ChzzkModel):\n    chat_message_count: int\n    restrict: bool\n    restrict_count: int\n    temporary_restrict: bool\n    temporary_restrict_count: int",
+        "detail": "manage.chat_activity_count",
+        "documentation": {}
+    },
+    {
+        "label": "ChatRule",
+        "kind": 6,
+        "importPath": "manage.chat_rule",
+        "description": "manage.chat_rule",
+        "peekOfCode": "class ChatRule(ChzzkModel):\n    channel_id: str\n    rule: Optional[str]",
+        "detail": "manage.chat_rule",
+        "documentation": {}
+    },
+    {
+        "label": "SortType",
+        "kind": 6,
+        "importPath": "manage.enums",
+        "description": "manage.enums",
+        "peekOfCode": "class SortType(Enum):\n    recent = \"RECENT\"\n    longer = \"LONGER\"\nclass SubscriberTier(Enum):\n    tier1 = \"TIER_1\"\n    tier2 = \"TIER_2\"",
+        "detail": "manage.enums",
+        "documentation": {}
+    },
+    {
+        "label": "SubscriberTier",
+        "kind": 6,
+        "importPath": "manage.enums",
+        "description": "manage.enums",
+        "peekOfCode": "class SubscriberTier(Enum):\n    tier1 = \"TIER_1\"\n    tier2 = \"TIER_2\"",
+        "detail": "manage.enums",
+        "documentation": {}
+    },
+    {
+        "label": "ChzzkManageSession",
+        "kind": 6,
+        "importPath": "manage.http",
+        "description": "manage.http",
+        "peekOfCode": "class ChzzkManageSession(ChzzkSession):\n    def __init__(self, loop: Optional[asyncio.AbstractEventLoop] = None):\n        super().__init__(base_url=\"https://api.chzzk.naver.com\", loop=loop)\n    @get_pydantic_response_model()\n    @get(\n        \"/manage/v1/channels/{channel_id}/restrict-users/{target_id}/validate\",\n        directly_response=True,\n    )\n    @ChzzkSession.configuration(login_able=True, login_required=True)\n    async def validate_restrict(",
+        "detail": "manage.http",
+        "documentation": {}
+    },
+    {
+        "label": "ManageClient",
+        "kind": 6,
+        "importPath": "manage.manage_client",
+        "description": "manage.manage_client",
+        "peekOfCode": "class ManageClient:\n    \"\"\"Represent a client that provides broadcast management functionality.\"\"\"\n    def __init__(self, channel_id: str, client: Client):\n        self.channel_id = channel_id\n        self.client = client\n        # All manage feature needs login.\n        if not self.client._api_session.has_login:\n            raise LoginRequired()\n        self._http = ChzzkManageSession(self.client.loop)\n        self._http.login(",
+        "detail": "manage.manage_client",
+        "documentation": {}
+    },
+    {
+        "label": "ManageResult",
+        "kind": 6,
+        "importPath": "manage.manage_search",
+        "description": "manage.manage_search",
+        "peekOfCode": "class ManageResult(ChzzkModel, Generic[T]):\n    page: int\n    size: int\n    total_count: int\n    total_pages: int\n    data: List[T]\n    def __iter__(self):\n        return self.data.__iter__()\n    def __len__(self):\n        return self.total_count",
+        "detail": "manage.manage_search",
+        "documentation": {}
+    },
+    {
+        "label": "FollowingInfo",
+        "kind": 6,
+        "importPath": "manage.manage_search",
+        "description": "manage.manage_search",
+        "peekOfCode": "class FollowingInfo(ChzzkModel):\n    following: bool\n    notification: bool\n    follow_date: Optional[datetime.datetime]\nclass ManageSubcriber(ChzzkModel):  # incomplete data\n    user_id_hash: Optional[str]\n    nickname: Optional[str]\n    profile_image_url: Optional[str]\n    verified_mark: bool = False\n    total_month: int",
+        "detail": "manage.manage_search",
+        "documentation": {}
+    },
+    {
+        "label": "ManageSubcriber",
+        "kind": 6,
+        "importPath": "manage.manage_search",
+        "description": "manage.manage_search",
+        "peekOfCode": "class ManageSubcriber(ChzzkModel):  # incomplete data\n    user_id_hash: Optional[str]\n    nickname: Optional[str]\n    profile_image_url: Optional[str]\n    verified_mark: bool = False\n    total_month: int\n    tier: str\n    publish_period: int\n    twitch_month: Optional[int] = None\n    created_date: datetime.datetime",
+        "detail": "manage.manage_search",
+        "documentation": {}
+    },
+    {
+        "label": "ManageFollower",
+        "kind": 6,
+        "importPath": "manage.manage_search",
+        "description": "manage.manage_search",
+        "peekOfCode": "class ManageFollower(ChzzkModel):\n    user: PartialUser\n    following: FollowingInfo\n    channel_following: FollowingInfo\nclass RestrictUser(PartialUser, ManagerClientAccessable):\n    seq: int\n    execute_nickname: str\n    created_date: datetime.datetime\n    release_date: Optional[datetime.datetime] = None\n    memo: str = \"\"",
+        "detail": "manage.manage_search",
+        "documentation": {}
+    },
+    {
+        "label": "RestrictUser",
+        "kind": 6,
+        "importPath": "manage.manage_search",
+        "description": "manage.manage_search",
+        "peekOfCode": "class RestrictUser(PartialUser, ManagerClientAccessable):\n    seq: int\n    execute_nickname: str\n    created_date: datetime.datetime\n    release_date: Optional[datetime.datetime] = None\n    memo: str = \"\"\n    @property\n    def restrict_days(self) -> Optional[int]:\n        \"\"\"Get restrict days\"\"\"\n        if self.release_date is None:",
+        "detail": "manage.manage_search",
+        "documentation": {}
+    },
+    {
+        "label": "UnrestrictRequest",
+        "kind": 6,
+        "importPath": "manage.manage_search",
+        "description": "manage.manage_search",
+        "peekOfCode": "class UnrestrictRequest(ChzzkModel, ManagerClientAccessable):\n    request_no: int\n    restrict_seq: int\n    user: PartialUser = Field(alias=\"userResponse\")\n    vindication: str\n    created_date: datetime.datetime\n    @ManagerClientAccessable.based_manage_client\n    async def approve(self):\n        \"\"\"Approve this unrestrict activity request.\"\"\"\n        await self._manage_client.remove_restrict(self.user_id_hash)",
+        "detail": "manage.manage_search",
+        "documentation": {}
+    },
+    {
+        "label": "ManageVideo",
+        "kind": 6,
+        "importPath": "manage.manage_search",
+        "description": "manage.manage_search",
+        "peekOfCode": "class ManageVideo(PartialVideo):\n    live_id: Optional[int] = None\n    created_date: Annotated[\n        datetime.datetime, BeforeValidator(ChzzkModel.special_date_parsing_validator)\n    ]\n    like_count: int\n    read_count: int\n    comment_count: int\n    vod_status: str\n    exposure: bool",
+        "detail": "manage.manage_search",
+        "documentation": {}
+    },
+    {
+        "label": "T",
+        "kind": 5,
+        "importPath": "manage.manage_search",
+        "description": "manage.manage_search",
+        "peekOfCode": "T = TypeVar(\"T\")\nclass ManageResult(ChzzkModel, Generic[T]):\n    page: int\n    size: int\n    total_count: int\n    total_pages: int\n    data: List[T]\n    def __iter__(self):\n        return self.data.__iter__()\n    def __len__(self):",
+        "detail": "manage.manage_search",
+        "documentation": {}
+    },
+    {
+        "label": "ProhibitWord",
+        "kind": 6,
+        "importPath": "manage.prohibit_word",
+        "description": "manage.prohibit_word",
+        "peekOfCode": "class ProhibitWord(ChzzkModel, ManagerClientAccessable):\n    created_date: datetime.datetime\n    nickname: str\n    prohibit_word: str\n    prohibit_word_no: int\n    @ManagerClientAccessable.based_manage_client\n    async def remove(self):\n        \"\"\"Remove this prohibit word.\"\"\"\n        await self._manage_client.remove_prohibit_word(self)\n    @ManagerClientAccessable.based_manage_client",
+        "detail": "manage.prohibit_word",
+        "documentation": {}
+    },
+    {
+        "label": "ProhibitWordResponse",
+        "kind": 6,
+        "importPath": "manage.prohibit_word",
+        "description": "manage.prohibit_word",
+        "peekOfCode": "class ProhibitWordResponse(ChzzkModel):\n    prohibit_word_list: list[ProhibitWord]",
+        "detail": "manage.prohibit_word",
+        "documentation": {}
+    },
+    {
+        "label": "Stream",
+        "kind": 6,
+        "importPath": "manage.stream",
+        "description": "manage.stream",
+        "peekOfCode": "class Stream(ChzzkModel):\n    stream_key: str\n    stream_seq: int\n    stream_url: str",
+        "detail": "manage.stream",
+        "documentation": {}
+    },
+    {
+        "label": "ChzzkModel",
+        "kind": 6,
+        "importPath": "base_model",
+        "description": "base_model",
+        "peekOfCode": "class ChzzkModel(BaseModel):\n    model_config = ConfigDict(\n        alias_generator=to_camel, frozen=True, extra=Extra.allow  # prevent exception.\n    )\n    @staticmethod\n    def special_date_parsing_validator(value: T) -> T:\n        if not isinstance(value, str):\n            return value\n        return value.replace(\"+09\", \"\")\nclass Content(ChzzkModel, Generic[T]):",
+        "detail": "base_model",
+        "documentation": {}
+    },
+    {
+        "label": "Content",
+        "kind": 6,
+        "importPath": "base_model",
+        "description": "base_model",
+        "peekOfCode": "class Content(ChzzkModel, Generic[T]):\n    code: int\n    message: Optional[str]\n    content: Optional[T]\nclass ManagerClientAccessable(BaseModel):\n    _manage_client: Optional[ManageClient] = PrivateAttr(default=None)\n    @staticmethod\n    def based_manage_client(func):\n        @wraps(func)\n        async def wrapper(self, *args, **kwargs):",
+        "detail": "base_model",
+        "documentation": {}
+    },
+    {
+        "label": "ManagerClientAccessable",
+        "kind": 6,
+        "importPath": "base_model",
+        "description": "base_model",
+        "peekOfCode": "class ManagerClientAccessable(BaseModel):\n    _manage_client: Optional[ManageClient] = PrivateAttr(default=None)\n    @staticmethod\n    def based_manage_client(func):\n        @wraps(func)\n        async def wrapper(self, *args, **kwargs):\n            if not self.is_interactable:\n                raise RuntimeError(\n                    f\"This {self.__class__.__name__} is intended to store data only.\"\n                )",
+        "detail": "base_model",
+        "documentation": {}
+    },
+    {
+        "label": "T",
+        "kind": 5,
+        "importPath": "base_model",
+        "description": "base_model",
+        "peekOfCode": "T = TypeVar(\"T\")\nclass ChzzkModel(BaseModel):\n    model_config = ConfigDict(\n        alias_generator=to_camel, frozen=True, extra=Extra.allow  # prevent exception.\n    )\n    @staticmethod\n    def special_date_parsing_validator(value: T) -> T:\n        if not isinstance(value, str):\n            return value\n        return value.replace(\"+09\", \"\")",
+        "detail": "base_model",
+        "documentation": {}
+    },
+    {
+        "label": "ChannelPersonalData",
+        "kind": 6,
+        "importPath": "channel",
+        "description": "channel",
+        "peekOfCode": "class ChannelPersonalData(ChzzkModel):\n    private_user_block: bool = False\nclass PartialChannel(ChzzkModel):\n    id: str = Field(alias=\"channelId\")\n    name: str = Field(alias=\"channelName\")\n    image: Optional[str] = Field(alias=\"channelImageUrl\")\n    verified_mark: bool = False\n    personal_data: Optional[ChannelPersonalData] = None\nclass Channel(PartialChannel):\n    description: str = Field(alias=\"channelDescription\")",
+        "detail": "channel",
+        "documentation": {}
+    },
+    {
+        "label": "PartialChannel",
+        "kind": 6,
+        "importPath": "channel",
+        "description": "channel",
+        "peekOfCode": "class PartialChannel(ChzzkModel):\n    id: str = Field(alias=\"channelId\")\n    name: str = Field(alias=\"channelName\")\n    image: Optional[str] = Field(alias=\"channelImageUrl\")\n    verified_mark: bool = False\n    personal_data: Optional[ChannelPersonalData] = None\nclass Channel(PartialChannel):\n    description: str = Field(alias=\"channelDescription\")\n    follower: int = Field(\"followerCount\")\n    open_live: bool",
+        "detail": "channel",
+        "documentation": {}
+    },
+    {
+        "label": "Channel",
+        "kind": 6,
+        "importPath": "channel",
+        "description": "channel",
+        "peekOfCode": "class Channel(PartialChannel):\n    description: str = Field(alias=\"channelDescription\")\n    follower: int = Field(\"followerCount\")\n    open_live: bool",
+        "detail": "channel",
+        "documentation": {}
+    },
+    {
+        "label": "Client",
+        "kind": 6,
+        "importPath": "client",
+        "description": "client",
+        "peekOfCode": "class Client:\n    \"\"\"Represents a client to connect Chzzk (Naver Live Streaming).\"\"\"\n    def __init__(\n        self,\n        loop: Optional[asyncio.AbstractEventLoop] = None,\n        authorization_key: Optional[str] = None,\n        session_key: Optional[str] = None,\n    ):\n        self.loop = loop or asyncio.get_event_loop()\n        self._closed = False",
+        "detail": "client",
+        "documentation": {}
+    },
+    {
+        "label": "ChzzkpyException",
+        "kind": 6,
+        "importPath": "error",
+        "description": "error",
+        "peekOfCode": "class ChzzkpyException(Exception):\n    pass\nclass LoginRequired(ChzzkpyException):\n    \"\"\"Exception that’s raised when a method need login.\"\"\"\n    def __init__(self):\n        super(LoginRequired, self).__init__(\n            \"This method(feature) needs to login. Please use `login()` method.\"\n        )\nclass BadRequestException(ChzzkpyException):\n    \"\"\"Exception that’s raised for when status code 400 occurs.\"\"\"",
+        "detail": "error",
+        "documentation": {}
+    },
+    {
+        "label": "LoginRequired",
+        "kind": 6,
+        "importPath": "error",
+        "description": "error",
+        "peekOfCode": "class LoginRequired(ChzzkpyException):\n    \"\"\"Exception that’s raised when a method need login.\"\"\"\n    def __init__(self):\n        super(LoginRequired, self).__init__(\n            \"This method(feature) needs to login. Please use `login()` method.\"\n        )\nclass BadRequestException(ChzzkpyException):\n    \"\"\"Exception that’s raised for when status code 400 occurs.\"\"\"\n    def __init__(self, message: Optional[str] = None):\n        if message is None:",
+        "detail": "error",
+        "documentation": {}
+    },
+    {
+        "label": "BadRequestException",
+        "kind": 6,
+        "importPath": "error",
+        "description": "error",
+        "peekOfCode": "class BadRequestException(ChzzkpyException):\n    \"\"\"Exception that’s raised for when status code 400 occurs.\"\"\"\n    def __init__(self, message: Optional[str] = None):\n        if message is None:\n            message = \"Invaild input value\"\n        super(BadRequestException, self).__init__(message)\nclass UnauthorizedException(ChzzkpyException):\n    \"\"\"Exception that’s raised for when status code 401 occurs.\"\"\"\n    def __init__(self, message: Optional[str] = None):\n        if message is None:",
+        "detail": "error",
+        "documentation": {}
+    },
+    {
+        "label": "UnauthorizedException",
+        "kind": 6,
+        "importPath": "error",
+        "description": "error",
+        "peekOfCode": "class UnauthorizedException(ChzzkpyException):\n    \"\"\"Exception that’s raised for when status code 401 occurs.\"\"\"\n    def __init__(self, message: Optional[str] = None):\n        if message is None:\n            message = \"Not Found\"\n        super(UnauthorizedException, self).__init__(message)\nclass ForbiddenException(ChzzkpyException):\n    \"\"\"Exception that’s raised for when status code 403 occurs.\"\"\"\n    def __init__(self, message: Optional[str] = None):\n        if message is None:",
+        "detail": "error",
+        "documentation": {}
+    },
+    {
+        "label": "ForbiddenException",
+        "kind": 6,
+        "importPath": "error",
+        "description": "error",
+        "peekOfCode": "class ForbiddenException(ChzzkpyException):\n    \"\"\"Exception that’s raised for when status code 403 occurs.\"\"\"\n    def __init__(self, message: Optional[str] = None):\n        if message is None:\n            message = \"Invaild permission\"\n        super(ForbiddenException, self).__init__(message)\nclass NotFoundException(ChzzkpyException):\n    \"\"\"Exception that’s raised for when status code 404 occurs.\"\"\"\n    def __init__(self, message: Optional[str] = None):\n        if message is None:",
+        "detail": "error",
+        "documentation": {}
+    },
+    {
+        "label": "NotFoundException",
+        "kind": 6,
+        "importPath": "error",
+        "description": "error",
+        "peekOfCode": "class NotFoundException(ChzzkpyException):\n    \"\"\"Exception that’s raised for when status code 404 occurs.\"\"\"\n    def __init__(self, message: Optional[str] = None):\n        if message is None:\n            message = \"Not Found\"\n        super(NotFoundException, self).__init__(message)\nclass TooManyRequestsException(ChzzkpyException):\n    \"\"\"Exception that’s raised for when status code 429 occurs.\"\"\"\n    def __init__(self, message: Optional[str] = None):\n        if message is None:",
+        "detail": "error",
+        "documentation": {}
+    },
+    {
+        "label": "TooManyRequestsException",
+        "kind": 6,
+        "importPath": "error",
+        "description": "error",
+        "peekOfCode": "class TooManyRequestsException(ChzzkpyException):\n    \"\"\"Exception that’s raised for when status code 429 occurs.\"\"\"\n    def __init__(self, message: Optional[str] = None):\n        if message is None:\n            message = \"Too many requests, try later.\"\n        super(TooManyRequestsException, self).__init__(message)\nclass HTTPException(ChzzkpyException):\n    \"\"\"Exception that’s raised when an HTTP request operation fails.\"\"\"\n    def __init__(self, code: int, message: Optional[str] = None):\n        if message is None:",
+        "detail": "error",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "kind": 6,
+        "importPath": "error",
+        "description": "error",
+        "peekOfCode": "class HTTPException(ChzzkpyException):\n    \"\"\"Exception that’s raised when an HTTP request operation fails.\"\"\"\n    def __init__(self, code: int, message: Optional[str] = None):\n        if message is None:\n            message = f\"Reponsed error code ({code})\"\n        else:\n            message += f\" ({code})\"\n        super(HTTPException, self).__init__(message)",
+        "detail": "error",
+        "documentation": {}
+    },
+    {
+        "label": "ChzzkSession",
+        "kind": 6,
+        "importPath": "http",
+        "description": "http",
+        "peekOfCode": "class ChzzkSession(Session):\n    def __init__(self, base_url: str, loop: Optional[asyncio.AbstractEventLoop] = None):\n        super().__init__(base_url=base_url, loop=loop)\n        self._authorization_key = None\n        self._session_key = None\n    def login(self, authorization_key: str, session_key: str):\n        self._authorization_key = authorization_key\n        self._session_key = session_key\n    @property\n    def has_login(self) -> bool:",
+        "detail": "http",
+        "documentation": {}
+    },
+    {
+        "label": "ChzzkAPISession",
+        "kind": 6,
+        "importPath": "http",
+        "description": "http",
+        "peekOfCode": "class ChzzkAPISession(ChzzkSession):\n    def __init__(self, loop: Optional[asyncio.AbstractEventLoop] = None):\n        super().__init__(base_url=\"https://api.chzzk.naver.com\", loop=loop)\n    @get_pydantic_response_model()\n    @get(\"/polling/v2/channels/{channel_id}/live-status\", directly_response=True)\n    @ChzzkSession.configuration(login_able=True, login_required=False)\n    async def live_status(\n        self, channel_id: Annotated[str, Path]\n    ) -> Content[Optional[LiveStatus]]:\n        pass",
+        "detail": "http",
+        "documentation": {}
+    },
+    {
+        "label": "NaverGameAPISession",
+        "kind": 6,
+        "importPath": "http",
+        "description": "http",
+        "peekOfCode": "class NaverGameAPISession(ChzzkSession):\n    def __init__(self, loop: Optional[asyncio.AbstractEventLoop] = None):\n        super().__init__(base_url=\"https://comm-api.game.naver.com\", loop=loop)\n    @get_pydantic_response_model()\n    @get(\"/nng_main/v1/user/getUserStatus\", directly_response=True)\n    @ChzzkSession.configuration(login_able=True, login_required=True)\n    async def user(self) -> Content[User]:\n        pass",
+        "detail": "http",
+        "documentation": {}
+    },
+    {
+        "label": "_log",
+        "kind": 5,
+        "importPath": "http",
+        "description": "http",
+        "peekOfCode": "_log = logging.getLogger(__name__)\n_user_agent: Final[str] = (\n    \"Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36\"\n    \"(KHTML, like Gecko) Chrome/37.0.2049.0 Safari/537.36\"\n)\nclass ChzzkSession(Session):\n    def __init__(self, base_url: str, loop: Optional[asyncio.AbstractEventLoop] = None):\n        super().__init__(base_url=base_url, loop=loop)\n        self._authorization_key = None\n        self._session_key = None",
+        "detail": "http",
+        "documentation": {}
+    },
+    {
+        "label": "LivePollingStatus",
+        "kind": 6,
+        "importPath": "live",
+        "description": "live",
+        "peekOfCode": "class LivePollingStatus(ChzzkModel):\n    status: str\n    is_publishing: bool\n    playable_status: str\n    traffic_throttling: int\n    call_period_millisecond: int = Field(alias=\"callPeriodMilliSecond\")\nclass LiveStatus(ChzzkModel):\n    live_title: str\n    status: Literal[\"OPEN\", \"CLOSE\"]\n    concurrent_user_count: int",
+        "detail": "live",
+        "documentation": {}
+    },
+    {
+        "label": "LiveStatus",
+        "kind": 6,
+        "importPath": "live",
+        "description": "live",
+        "peekOfCode": "class LiveStatus(ChzzkModel):\n    live_title: str\n    status: Literal[\"OPEN\", \"CLOSE\"]\n    concurrent_user_count: int\n    accumulate_count: int\n    paid_promotion: bool\n    adult: bool\n    chat_channel_id: Optional[str]\n    category_type: Optional[str]\n    live_category: Optional[str]",
+        "detail": "live",
+        "documentation": {}
+    },
+    {
+        "label": "BaseLive",
+        "kind": 6,
+        "importPath": "live",
+        "description": "live",
+        "peekOfCode": "class BaseLive(ChzzkModel):\n    live_id: int\n    live_title: str\n    live_image_url: str\n    accumulate_count: int\n    adult: bool\n    chat_channel_id: Optional[str]\n    category_type: Optional[str]\n    concurrent_user_count: int\n    default_thumbnail_image_url: Optional[str]",
+        "detail": "live",
+        "documentation": {}
+    },
+    {
+        "label": "Live",
+        "kind": 6,
+        "importPath": "live",
+        "description": "live",
+        "peekOfCode": "class Live(BaseLive):\n    model_config = ConfigDict(frozen=False)\n    channel_id: str\n    channel: Optional[PartialChannel] = None\nclass LiveDetail(BaseLive):\n    status: Literal[\"OPEN\", \"CLOSE\"]\n    live_polling_status: Json[LivePollingStatus] = Field(alias=\"livePollingStatusJson\")\n    close_date: datetime.datetime\n    chat_active: bool\n    chat_available_group: str",
+        "detail": "live",
+        "documentation": {}
+    },
+    {
+        "label": "LiveDetail",
+        "kind": 6,
+        "importPath": "live",
+        "description": "live",
+        "peekOfCode": "class LiveDetail(BaseLive):\n    status: Literal[\"OPEN\", \"CLOSE\"]\n    live_polling_status: Json[LivePollingStatus] = Field(alias=\"livePollingStatusJson\")\n    close_date: datetime.datetime\n    chat_active: bool\n    chat_available_group: str\n    chat_available_condition: str\n    paid_promotion: bool\n    min_follower_minute: int\n    user_adult_status: Optional[str]",
+        "detail": "live",
+        "documentation": {}
+    },
+    {
+        "label": "SearchResult",
+        "kind": 6,
+        "importPath": "search",
+        "description": "search",
+        "peekOfCode": "class SearchResult(ChzzkModel):\n    channel: Optional[Channel | PartialChannel] = Field(union_mode=\"left_to_right\")\n    live: Optional[Live] = None\n    video: Optional[Video] = None\nclass TopSearchResult(ChzzkModel):\n    data: list[str | SearchResult]\n    size: int\n    # offset: int",
+        "detail": "search",
+        "documentation": {}
+    },
+    {
+        "label": "TopSearchResult",
+        "kind": 6,
+        "importPath": "search",
+        "description": "search",
+        "peekOfCode": "class TopSearchResult(ChzzkModel):\n    data: list[str | SearchResult]\n    size: int\n    # offset: int",
+        "detail": "search",
+        "documentation": {}
+    },
+    {
+        "label": "UserRole",
+        "kind": 6,
+        "importPath": "user",
+        "description": "user",
+        "peekOfCode": "class UserRole(Enum):\n    common_user = \"common_user\"\n    streamer = \"streamer\"\n    chat_manager = \"streaming_chat_manager\"\n    channel_manager = \"streaming_channel_manager\"\n    settlement_manager = \"streaming_settlement_manager\"\n    manager = \"manager\"\nclass PartialUser(ChzzkModel, ManagerClientAccessable):\n    user_id_hash: Optional[str]\n    nickname: Optional[str]",
+        "detail": "user",
+        "documentation": {}
+    },
+    {
+        "label": "PartialUser",
+        "kind": 6,
+        "importPath": "user",
+        "description": "user",
+        "peekOfCode": "class PartialUser(ChzzkModel, ManagerClientAccessable):\n    user_id_hash: Optional[str]\n    nickname: Optional[str]\n    profile_image_url: Optional[str] = None\n    verified_mark: bool = False\n    @ManagerClientAccessable.based_manage_client\n    async def add_restrict(\n        self,\n        days: Literal[1, 3, 7, 15, 30, 90] | None = 7,\n        reason: Optional[str] = None,",
+        "detail": "user",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "kind": 6,
+        "importPath": "user",
+        "description": "user",
+        "peekOfCode": "class User(PartialUser):\n    has_profile: bool\n    penalties: Optional[list[Any]]  # typing: ???\n    official_noti_agree: bool\n    official_noti_agree_updated_date: Annotated[\n        Optional[datetime.datetime],\n        BeforeValidator(ChzzkModel.special_date_parsing_validator),\n    ]  # Example: YYYY-MM-DDTHH:MM:SS.SSS+09\n    logged_in: Optional[bool]",
+        "detail": "user",
+        "documentation": {}
+    },
+    {
+        "label": "PartialVideo",
+        "kind": 6,
+        "importPath": "video",
+        "description": "video",
+        "peekOfCode": "class PartialVideo(ChzzkModel):\n    id: Optional[str] = Field(alias=\"videoId\")\n    number: int = Field(alias=\"videoNo\")\n    title: str = Field(alias=\"videoTitle\")\n    type: str = Field(alias=\"videoType\")\n    duration: int\n    publish_date: Annotated[\n        Optional[datetime.datetime],\n        BeforeValidator(ChzzkModel.special_date_parsing_validator),\n    ] = None",
+        "detail": "video",
+        "documentation": {}
+    },
+    {
+        "label": "Video",
+        "kind": 6,
+        "importPath": "video",
+        "description": "video",
+        "peekOfCode": "class Video(PartialVideo):\n    model_config = ConfigDict(frozen=False)\n    adult: bool\n    category_type: Optional[str]\n    channel: Optional[PartialChannel] = None\n    channel_id: str\n    # publish_date_at: int # div/1000\n    read_count: int\n    video_category: Optional[str]\n    video_category_value: str",
+        "detail": "video",
+        "documentation": {}
+    }
+]

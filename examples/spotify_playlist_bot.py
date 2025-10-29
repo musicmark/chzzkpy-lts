@@ -5,14 +5,15 @@ import asyncio
 from typing import Any
 from pydantic import BaseModel
 
-from chzzkpy.offical import Client, Message, UserPermission
+from chzzkpy_lts import ChatClient, ChatMessage
 
 # Configuration
 prefix = "$"
 
 # Naver Authorization
-client_id = "client_id"
-client_secret = "client_secret"
+channel_id = "service_channel_id"
+authorization_key = "authorization_key"
+session_key = "session_key"
 
 
 # Spotify Authorization
@@ -26,7 +27,7 @@ oauth_manager = spotipy.SpotifyOAuth(
 
 oauth_manager.get_auth_response()
 
-chzzk_client = Client(client_id, client_secret)
+chzzk_client = ChatClient(client_id)
 spotify_client = spotipy.Spotify(oauth_manager=oauth_manager)
 
 
@@ -47,7 +48,7 @@ async def on_connect(_):
 
 
 @chzzk_client.event
-async def on_chat(message: Message):
+async def on_chat(message: ChatMessage):
     if not message.content.startswith("%s선곡" % prefix):
         return
 
@@ -64,16 +65,4 @@ async def on_chat(message: Message):
     await message.send("%s - %s 노래가 추가되었습니다." % (item.name, item.artists))
     return
 
-
-async def main():
-    authorization_url = chzzk_client.generate_authorization_token_url(
-        redirect_url="https://localhost", state="abcd12345"
-    )
-    print(f"Please login with this url: {authorization_url}")
-    code = input("Please input response code: ")
-
-    user_client = await chzzk_client.generate_user_client(code, "abcd12345")
-    await user_client.connect(UserPermission(chat=True))
-
-
-asyncio.run(main())
+chzzk_client.run(authorization_key, session_key)
